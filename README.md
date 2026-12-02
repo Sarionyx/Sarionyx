@@ -7,15 +7,16 @@
                                 |___/
 ```
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1500&color=8B949E&vCenter=true&width=420&lines=Cr%C3%A9ateur+de+jeux+vid%C3%A9o;Artiste+3D+sur+Blender" alt="Créateur de jeux vidéo · Artiste 3D sur Blender" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1500&color=8B949E&vCenter=true&width=420&lines=Cr%C3%A9ateur+de+jeux+vid%C3%A9o;Artiste+3D+sur+Blender" alt="Video Games Dev · 3D on Blender Sometimes · Often web tools" />
+
+CODE & VIBECODE
 
 ---
 
-### À propos
+### About Me
 
-- 🎮 Video Games sometimes
-- 🧊 New to Blender
+- Well nothing important
 
-### Outils
+### TOOLS
 
 <img src="https://skillicons.dev/icons?i=py,html,js,css,powershell,rust,blender&perline=7" alt="Python, HTML, JavaScript, CSS, PowerShell, Rust, Blender" />
